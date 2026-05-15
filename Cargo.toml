@@ -1,0 +1,12 @@
+[package]
+name = "smdrs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+markdown = "1.0.0"
+tokio = { version = "1.52.3", features = ["full"] }
+warp = { version = "0.4.3", features = ["server"] }
+log = "0.4"
+env_logger = "0.11"
+notify = "6.1"
